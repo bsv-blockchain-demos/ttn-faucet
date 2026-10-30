@@ -41,8 +41,8 @@ Vitest · pnpm. Use Node.js 22.12+ and pnpm 10.31.0, matching the package requir
 ## Setup
 
 ```bash
-git clone https://github.com/bsv-blockchain-demos/ttn-faucet.git
-cd ttn-faucet
+git clone https://github.com/bsv-blockchain/faucet.git
+cd faucet
 pnpm install --frozen-lockfile
 cp .env.example .env            # then fill in the values (see below)
 mkdir -p data
@@ -193,7 +193,7 @@ to the same wallet is refused while one is still in progress.
 
 `@bsv/wallet-relay` needs `@bsv/sdk` 2.x while the faucet's wallet stack is on 1.x, so the relay runs
 as a small separate service in [`relay/`](relay/) (own `package.json`/lockfile, image
-`ttn-faucet-relay`). The faucet talks to it server-side; the relay's desktop token never reaches the
+`faucet-relay`). The faucet talks to it server-side; the relay's desktop token never reaches the
 browser.
 
 ```

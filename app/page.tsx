@@ -7,7 +7,7 @@ import { NetworkPanel } from './components/NetworkPanel'
 import { BrandMark } from './components/BrandMark'
 import { NETWORK_IDS } from '@/lib/networks'
 
-const GITHUB = 'https://github.com/bsv-blockchain-demos/ttn-faucet'
+const GITHUB = 'https://github.com/bsv-blockchain/faucet'
 const DOCS = `${GITHUB}#readme`
 const BSV = 'https://www.bsvblockchain.org'
 
